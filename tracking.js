@@ -3,7 +3,7 @@
    - Meta : Gestionnaire d'événements > votre pixel > « ID du jeu de données » (15 à 16 chiffres)
    - TikTok : TikTok Ads Manager > Outils > Événements > Web > votre pixel > « ID du pixel » (ex. CABC123...)
    Tant qu'un identifiant est vide, le pixel correspondant ne se charge pas. */
-var LGD_META_PIXEL_ID = '1457563953171051';
+var LGD_META_PIXEL_ID = '2440619226344093';
 var LGD_TIKTOK_PIXEL_ID = 'DC2NASRC77U0FTGMN610';
 
 /* Consentement cookies (CNIL) : les pixels ne se chargent qu'apres « Accepter ».
